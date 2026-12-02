@@ -10,11 +10,10 @@
 
 <br /><br />
 
-<a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/IvanHua2004/Personal-Portfoflio"><img src="https://img.shields.io/badge/Portfolio-EC4899?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ivan-hua"><img src="https://img.shields.io/badge/LinkedIn-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://ivanhua2004.github.io/Personal-Portfoflio/"><img src="https://img.shields.io/badge/Portfolio-EC4899?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:6366F1,100:EC4899" />
 
-<!-- TODO: replace YOUR-HANDLE with your LinkedIn, and point the Portfolio badge at your live site if it's deployed -->
